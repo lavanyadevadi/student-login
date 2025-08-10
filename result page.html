@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examination Results</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: lightblue;
+            margin: 0;
+            padding: 0;
+        }
+        h2 {
+            text-align: center;
+            padding-top: 20px;
+            color: #003366;
+        }
+        .input-box {
+            background: white;
+            width: 350px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .input-box input {
+            padding: 8px;
+            width: 80%;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .input-box button {
+            padding: 8px 20px;
+            border: none;
+            color: white;
+            background-color: #00aaff;
+            border-radius: 5px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        .input-box button:hover {
+            background-color: #008ecc;
+        }
+        table {
+            border-collapse: collapse;
+            width: 90%;
+            margin: 20px auto;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        th {
+            background-color: orange;
+            color: white;
+            padding: 10px;
+        }
+        td {
+            border-bottom: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+        .grade-summary {
+            background: white;
+            width: 300px;
+            margin: 30px auto;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .grade-summary table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .grade-summary th {
+            background-color: #00aaff;
+            color: white;
+            padding: 8px;
+        }
+        .grade-summary td {
+            padding: 8px;
+            text-align: center;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Examination Results</h2>
+
+    <div class="input-box">
+        <label><strong>Roll Number:</strong></label><br>
+        <input type="text" placeholder="Enter Roll Number"><br>
+        <button>Submit</button>
+        <button style="background-color: #ff6600;">Reset</button>
+    </div>
+
+    <table>
+        <tr>
+            <th>S.No</th>
+            <th>Code</th>
+            <th>Subject</th>
+            <th>Ch1</th>
+            <th>Credits Exclude</th>
+            <th>Credits</th>
+            <th>Status</th>
+        </tr>
+        <tr><td>1</td><td>23BHT103</td><td>Differential Eqations and vector calculations</td><td>S</td><td>0</td><td>3.00</td><td>P</td></tr>
+        <tr><td>2</td><td>23BHT104</td><td>Engineering Physics</td><td>B</td><td>0</td><td>3.00</td><td>P</td></tr>
+        <tr><td>3</td><td>23CST101</td><td>Data Structures</td><td>B</td><td>0</td><td>3.00</td><td>P</td></tr>
+        <tr><td>4</td><td>23EST102</td><td>Basic Electrical and Electronics Engineering</td><td>D</td><td>0</td><td>3.00</td><td>P</td></tr>
+        <tr><td>5</td><td>23CST205</td><td>Engineering Drawing</td><td>D</td><td>0</td><td>2.00</td><td>P</td></tr>
+        <tr><td>6</td><td>23ESL209</td><td>Engineering Physics Lab</td><td>A</td><td>0</td><td>1.50</td><td>P</td></tr>
+        <tr><td>7</td><td>23CAL202</td><td>Data Structures Lab</td><td>A</td><td>0</td><td>1.50</td><td>P</td></tr>
+        <tr><td>8</td><td>23CDL201</td><td>Basic Electrical and Electronics Engineering Lab</td><td>A</td><td>0</td><td>1.50</td><td>P</td></tr>
+        <tr><td>9</td><td>23CDS205</td><td>NSS/NCC/Scouts&Guides/Community Service</td><td>E</td><td>0</td><td>1.50</td><td>P</td></tr>
+    </table>
+
+    <div class="grade-summary">
+        <table>
+            <tr>
+                <th>S.G.P.A</th>
+                <th>C.G.P.A</th>
+            </tr>
+            <tr>
+                <td>7.85</td>
+                <td>7.43</td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>

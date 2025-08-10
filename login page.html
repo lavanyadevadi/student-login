@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <title>Student Login</title>
+  <style>.login-background {
+  height: 100vh;
+  background: linear-gradient(lightblue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Login form container */
+.login {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Heading */
+.headings{
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 40px;
+  font-style: bold;
+  color: #333;
+}
+
+/* Labels */
+.labels {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #444;
+}
+
+/* Inputs */
+.login input[type="text"],
+.login input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+  border-width: 2px;
+}
+
+input:focus {
+  border-color: #4facfe;
+  outline: none;
+}
+
+/* Submit button */
+.button {
+  width: 50%;
+  padding: 12px;
+  background: #4facfe;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.button:hover {
+  background: #00c6fb;
+}
+
+/* Sign up link */
+.login p {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
+
+.login a {
+  color: #4fd5fe;
+  text-decoration: none;
+}
+
+.login a:hover {
+  text-decoration: underline;
+}
+</style>
+</head>
+<body>
+  <div class="login-background">
+  <div class="login">
+    <h2 class="headings">STUDENT LOGIN</h2>
+    <form  method="POST">
+      <label  class="labels">Student Id</label>
+      <input type="text"  placeholder="Enter your Id" required />
+      <label for="password" class="labels">Password</label>
+      <input type="password" id="password" name="password" placeholder="Enter your password" required />
+      <button type="submit" class="button">Login</button>
+      <p>Already have an account? <a href="signup.html">Sign Up</a></p>
+    </form>
+    
+  </div>
+</div>
+</body>
+</html>

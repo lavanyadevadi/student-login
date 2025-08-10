@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom right, #cce0ff, #99ccff);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 90%;
+            max-width: 600px;
+            background: white;
+            margin: 50px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #003366;
+        }
+        .form-group {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        .form-group input,
+        .form-group select,
+        textarea {
+            flex: 1;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        textarea {
+            resize: none;
+            width: 100%;
+        }
+        .btn {
+            display: block;
+            width: 100px;
+            margin: 20px auto 0;
+            padding: 10px;
+            border: none;
+            background-color: #3399ff;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #007acc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Student Registration form</h2>
+        <form>
+            <div class="form-group">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+            </div>
+
+            <div class="form-group">
+                <input type="tel" placeholder="Phone Number" required>
+                <input type="date" required>
+            </div>
+
+            <div class="form-group">
+                <select required>
+                    <option value="">Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+                <input type="text" placeholder="Create Username" required>
+            </div>
+
+            <div class="form-group">
+                <input type="text" placeholder="Course Name" required>
+                <input type="text" placeholder="Course Code" required>
+            </div>
+
+            <div class="form-group">
+                <input type="text" placeholder="Roll Number" required>
+                <select required>
+                    <option value="">Year</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <select required>
+                    <option value="">Regulation</option>
+                    <option>R20</option>
+                    <option>R19</option>
+                    <option>R18</option>
+                </select>
+                <select required>
+                    <option value="">Semester</option>
+                    <option>1</option>
+                    <option>2</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <input type="password" placeholder="Create Password" required>
+                <input type="password" placeholder="Confirm Password" required>
+            </div>
+
+            <div>
+                <textarea placeholder="Address" rows="3"></textarea>
+            </div>
+
+            <div style="margin-top: 15px;">
+                <label>Upload ID Proof</label>
+                <input type="file" required>
+            </div>
+
+            <button class="btn" type="submit">Register</button>
+        </form>
+    </div>
+
+</body>
+</html>
